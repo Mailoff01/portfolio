@@ -1,25 +1,25 @@
-# The agents' skills
+# Skills dos agentes
 
-Each agent has its own playbooks (skills), and **the agent itself maintains them**: every correction from the owner becomes a general rule, written by the agent, on the spot. Below is just the goal of each one.
+Cada agente tem os próprios manuais (skills), e **é ele mesmo quem os mantém**: toda correção do dono vira uma regra geral escrita pelo próprio agente, na hora. Aqui vai só o objetivo de cada um.
 
-## Copy team
+## Time de copy
 
-| Skill | Agent | Goal |
+| Skill | Agente | Objetivo |
 |---|---|---|
-| **Campaign Canvas** | Orchestrator | Map what the audience wants to get done (the *jobs*) and turn it into the campaign's creative plan |
-| **Market research** | Orchestrator | Investigate each job with real sources, prioritizing the audience's own words |
-| **Creation core** | Creation | How to write in any format: angle, Big Idea, proof, the audience's words and what never to say |
-| **Format crafts** | Creation | One arm per format (landing page, static ad, short video), with what each one demands |
-| **Landing page architect** | Creation | Choose and order the page's blocks by the audience's level of awareness, before writing a line |
-| **Offline media** | Orchestrator and Creation | Adapt the message to channels outside the internet and define how to measure the result |
-| **Fine-tooth review** | Creation | Review the copy block by block against universal rules and each client's rules |
-| **Judge** | Judge | Give an opinion on the funnel and the piece, closing with "I would approve it" or "I would redo it, because…" |
+| **Canvas da campanha** | Orquestrador | Mapear o que o público quer resolver (os *jobs*) e transformar isso no plano de criação da campanha |
+| **Pesquisa de mercado** | Orquestrador | Investigar cada job com fontes reais, priorizando as palavras do próprio público |
+| **Núcleo de criação** | Criação | O jeito de escrever em qualquer formato: ângulo, Big Idea, prova, palavras do público e o que nunca dizer |
+| **Ofícios por formato** | Criação | Um braço para cada formato (landing page, anúncio estático, vídeo curto), com o que cada um exige |
+| **Arquiteto de landing page** | Criação | Escolher e ordenar os blocos da página pelo grau de consciência do público, antes de escrever |
+| **Mídia offline** | Orquestrador e Criação | Adaptar a mensagem a canais fora da internet e definir como medir o resultado |
+| **Pente fino** | Criação | Revisar a copy bloco a bloco contra as regras universais e as regras de cada cliente |
+| **Julgar** | Juiz | Dar parecer sobre o funil e a peça, fechando com "eu aprovaria" ou "eu refaria — porque…" |
 
-## Operations
+## Operação
 
-| Skill | Agent | Goal |
+| Skill | Agente | Objetivo |
 |---|---|---|
-| **Decision becomes task** | Delegator | Recognize what was decided in a conversation and turn it into a task with an owner, a due date and context |
-| **Client health** | Health Score | Record the signs of satisfaction and dissatisfaction in everything the client says, with the quote that proves it |
-| **Message triage** | Chief of Staff | Separate what matters and draft the reply in the owner's voice |
-| **Agent-to-agent requests** | Chief of Staff | Ask another agent for work by sending only what is essential, to spend as little context as possible |
+| **Decisão vira tarefa** | Delegador | Reconhecer o que foi decidido numa conversa e transformar em tarefa com responsável, prazo e contexto |
+| **Saúde do cliente** | Acusador (Health Score) | Registrar os sinais de satisfação e insatisfação de cada fala do cliente, com o trecho que prova |
+| **Triagem de mensagens** | Chefe | Separar o que importa e rascunhar a resposta na voz do dono |
+| **Conversa entre agentes** | Chefe | Pedir trabalho a outro agente mandando só o indispensável, para gastar o mínimo de contexto |

@@ -1,86 +1,88 @@
-# Rédea Solta (Loose Rein)
+# Rédea Solta
 
-**A methodology for building AI agents that work on their own and stay under control.**
+**🇧🇷 Português** · [🇺🇸 Read in English](en/README.md)
 
-> Every example in this repository uses **fictional data**, created for demonstration. No real client, person or conversation appears here.
+**Uma metodologia para criar agentes de IA que trabalham sozinhos e continuam sob controle.**
+
+> Todos os exemplos deste repositório usam **dados fictícios**, criados para demonstração. Nenhum cliente, pessoa ou conversa real aparece aqui.
 
 ---
 
-## In one sentence
+## Em uma frase
 
-An AI agent is a new hire: it needs a role, a playbook, controlled access, a routine and feedback. Rédea Solta ("loose rein") is the method for hiring, training and managing that hire. The agent **starts loose**, **shows everything it does** and **learns from every correction**. The human starts as the spark and ends as the coach.
+Agente de IA é um funcionário novo: precisa de cargo, manual, acessos controlados, rotina e feedback. A Rédea Solta é o método para contratar, treinar e gerir esse funcionário. Ele **nasce solto**, **mostra tudo o que faz** e **aprende com cada correção**. O humano começa como a faísca e termina como o treinador.
 
-## Who built it and why
+## Quem fez e por quê
 
-I'm an account manager at V4 Company, a marketing advisory firm in Brazil, and I'm not an engineer. I built Rédea Solta while running my own client portfolio. Most of the method's rules came from a real mistake made by an agent in production; the rest came from research, credited at the end of this page. Today four agents work in my operation: one was born with the method, and the other three were rebuilt by it. They turn conversations into tasks, watch the health of each client, write copy as a team, and triage my day.
+Sou gerente de contas na V4 Company, uma assessoria de marketing, e não sou engenheiro. Criei a Rédea Solta operando a minha própria carteira de clientes. A maioria das regras do método nasceu de um erro real de um agente em produção; as outras vieram de pesquisa, com crédito no fim desta página. Hoje, quatro agentes trabalham na minha operação: um nasceu com o método, e os outros três foram reformados por ele. São o que transforma conversas em tarefas, o que vigia a saúde de cada cliente, o time que escreve copy e o assistente que faz a triagem do dia.
 
-## The method in three parts
+## O método em três partes
 
 ```mermaid
 flowchart LR
-  M["<b>Assembly</b><br/>how the agent is born<br/>7 steps"] --> A["<b>Anatomy</b><br/>what it is made of<br/>8 layers"]
-  A --> C["<b>Cycle</b><br/>how it runs<br/>Let go → See → Pull the rein"]
-  C -- "every correction becomes a case" --> D{"Diagnosis:<br/>which layer failed?"}
-  D -- "one fix, one layer" --> A
+  M["<b>Montagem</b><br/>como o agente nasce<br/>7 etapas"] --> A["<b>Anatomia</b><br/>do que ele é feito<br/>8 camadas"]
+  A --> C["<b>Ciclo</b><br/>como ele roda<br/>Soltar → Ver → Puxar a rédea"]
+  C -- "toda correção vira um caso" --> D{"Diagnóstico:<br/>qual camada errou?"}
+  D -- "um conserto, uma camada" --> A
 ```
 
-| Part | Question it answers | Read |
+| Parte | Pergunta que responde | Leia |
 |---|---|---|
-| **Vision** | Where should an agent get to? | [methodology/vision.md](methodology/vision.md) |
-| **Anatomy: the 8 layers** | What is an agent made of, and where do you fix it when it fails? | [methodology/8-layers.md](methodology/8-layers.md) |
-| **Cycle: Let go → See → Pull the rein** | How does it run without becoming a black box? | [methodology/cycle.md](methodology/cycle.md) |
-| **Assembly: 7 steps** | How do you build a new agent from scratch? | [methodology/assembly.md](methodology/assembly.md) |
-| **Context and memory, in practice** | What does the agent keep, and what goes into its head for each task? | [methodology/context-and-memory.md](methodology/context-and-memory.md) |
+| **Visão** | Aonde um agente deve chegar? | [metodologia/visao.md](metodologia/visao.md) |
+| **Anatomia: as 8 camadas** | Do que um agente é feito, e onde mexer quando ele erra? | [metodologia/8-camadas.md](metodologia/8-camadas.md) |
+| **Ciclo: Soltar → Ver → Puxar a rédea** | Como ele roda sem virar caixa-preta? | [metodologia/ciclo.md](metodologia/ciclo.md) |
+| **Montagem: 7 etapas** | Como se cria um agente novo do zero? | [metodologia/montagem.md](metodologia/montagem.md) |
+| **Contexto e memória, na prática** | O que o agente guarda, e o que entra na cabeça dele em cada tarefa? | [metodologia/contexto-e-memoria.md](metodologia/contexto-e-memoria.md) |
 
-## Three ideas that are mine
+## Três ideias que são minhas
 
-1. **One fix, one layer.** When the agent fails, you first find **where** the failure is and only then touch it, the same way you diagnose an ad campaign: creative, audience, bid or landing page. Four questions in order (pantry, expiry date, countertop, cook) separate plumbing errors from judgment errors. In the first test run of one of the agents, **7 of the 15 misses were missing information**, not bad reasoning. Without the diagnosis, the playbook would have been rewritten for nothing.
-2. **Guard rail, not a cage.** Code blocks only what cannot be undone: deleting, money, keys, client data leaving the house. Everything else is a warning plus measurement. A four-question test decides whether a rule is a wall (code blocks it) or a rail (the playbook guides, and any deviation is measured). Quality rules hard-coded into the gatekeeper freeze the agent in front of any job nobody foresaw.
-3. **A judge only where there is a human gate to hand over.** If the owner approves every deliverable and wants to step out of that role one day, another AI judges and gets calibrated until it can take over. If the owner corrects the agent day to day, a judge would only duplicate the calibration, so the agent flags its own doubts instead.
+1. **Um conserto, uma camada.** Quando o agente erra, primeiro se descobre **onde** está o erro e só então se mexe nele, como no diagnóstico de uma campanha: criativo, público, lance ou página. Quatro perguntas em ordem (estoque, validade, bancada, cozinheiro) separam o erro de encanamento do erro de julgamento. Na primeira prova de um dos agentes, **7 das 15 perdas eram falta de informação**, não raciocínio ruim. Sem o diagnóstico, o manual teria sido reescrito à toa.
+2. **Guard rail, não jaula.** O código barra só o que não tem volta: apagar, dinheiro, chave, dado de cliente saindo para fora. Todo o resto é aviso e medição. Um teste de quatro perguntas decide se uma regra é muro (o código barra) ou trilho (o manual orienta e o desvio fica medido). Regra de qualidade presa no código engessa o agente diante de qualquer trabalho que ninguém previu.
+3. **Juiz só onde há um portão humano a delegar.** Se o dono aprova cada entrega e quer um dia sair desse lugar, outra IA julga e é calibrada até poder assumir. Se o dono corrige o agente no dia a dia, um juiz só duplicaria a calibração, e o agente marca as próprias dúvidas.
 
-## Built with the method
+## Feitos com o método
 
-| Agent | What it does | Read |
+| Agente | O que faz | Leia |
 |---|---|---|
-| **Delegator** | Reads WhatsApp groups and meetings and turns what was decided into tasks with an owner and a due date. Rebuilt by the method | [agents/delegator.md](agents/delegator.md) |
-| **Health Score** | Reads what the client says and measures the health of the relationship. The first agent built from scratch with the method | [agents/health-score.md](agents/health-score.md) |
-| **Copy team** | Orchestrator, research, creation and an independent judge: from brief to finished piece, each one with its defense | [agents/copy-team.md](agents/copy-team.md) |
-| **Chief of Staff** | Work assistant: triage, calendar and replies, which only go out with the owner's "ok" proven in code | [agents/chief-of-staff.md](agents/chief-of-staff.md) |
+| **Delegador** | Lê grupos de WhatsApp e reuniões e transforma o que foi decidido em tarefas com responsável e prazo. Reformado pelo método | [agentes/delegador.md](agentes/delegador.md) |
+| **Acusador (Health Score)** | Lê o que o cliente diz e mede a saúde da relação. O primeiro agente criado do zero com o método | [agentes/acusador.md](agentes/acusador.md) |
+| **Time de copy** | Orquestrador, pesquisa, criação e um juiz independente: do briefing à peça, cada uma com a sua defesa | [agentes/time-de-copy.md](agentes/time-de-copy.md) |
+| **Chefe** | Assistente de trabalho: triagem, agenda e respostas, que só saem com o "ok" do dono provado em código | [agentes/chefe.md](agentes/chefe.md) |
 
-All four run on Hermes Agent, an open-source agent framework. The methodology does not depend on it.
+Os quatro rodam sobre o Hermes Agent, um framework open source de agentes. A metodologia não depende dele.
 
-## Where each piece stands, honestly
+## Onde cada peça está, com franqueza
 
-Each piece of the method has a score from **1 to 4**:
-- **1 · Known:** written down, but does not exist in code.
-- **2 · Tried:** passed tests, no real use yet.
-- **3 · Running:** runs on real data.
-- **4 · Proven:** runs, with the result measured.
+Cada peça do método tem uma nota de **1 a 4**:
+- **1 · Conhecido:** está escrito, mas não existe em código.
+- **2 · Experimentado:** passou nos testes, sem uso real.
+- **3 · Executado:** roda com dado real.
+- **4 · Comprovado:** roda, com o resultado medido.
 
-Next to it is where the market stands as of December 2026: Basic, Mature or Frontier.
+Ao lado vai o degrau do mercado em dezembro de 2026: Básico, Maduro ou Fronteira.
 
-| Layer | Piece | Score | Market |
+| Camada | Peça | Nota | Mercado |
 |---|---|---|---|
-| Skills | The agent fixes its own playbook on the spot, using the owner's words | **4** | Frontier |
-| Guardrails | Structural wall in code (single door to the data, client roster, never deletes) | **4** | Mature |
-| Guardrails | Personal data masked before saving or sending | **4** | Mature |
-| Context | Log of what enters the context window, with tokens per block | **4** | Mature |
-| Memory | Append-only episode store (over 1,400 records) | **4** | Mature |
-| Orchestration | Multi-agent team in a group chat, with agents talking to each other | **3** | Frontier |
-| Tools | The agent builds its own tools, with alerts and a lock | **2** | Frontier |
-| Skills | Proof that a rewritten playbook did not get worse | **1** | Frontier |
+| Skills | O agente corrige o próprio manual na hora, com as palavras do dono | **4** | Fronteira |
+| Guardrails | Muro estrutural em código (porta única para o dado, carteira, nunca apaga) | **4** | Maduro |
+| Guardrails | Máscara de dado pessoal antes de gravar ou enviar | **4** | Maduro |
+| Contexto | Registro do que entra na janela, com tokens por bloco | **4** | Maduro |
+| Memória | Armazém de episódios só por acréscimo (mais de 1.400 registros) | **4** | Maduro |
+| Orquestração | Time multiagente em grupo, com agentes conversando entre si | **3** | Fronteira |
+| Ferramentas | O agente cria as próprias ferramentas, com aviso e trava | **2** | Fronteira |
+| Skills | Prova de que o manual reescrito não piorou | **1** | Fronteira |
 
-A low score on a Frontier piece is not lagging behind; it is a bet. And a piece only reaches 4 with a measured result.
+A nota baixa numa peça de Fronteira não é atraso, é aposta. E a nota só chega a 4 com o resultado medido.
 
-## Where the other pieces come from
+## De onde vêm as outras peças
 
-The method combines what I learned in operation with what the field has already proven:
-- **The four memory types** (procedural, semantic, episodic, working): CoALA, *Cognitive Architectures for Language Agents* (arXiv 2309.02427).
-- **Judge autonomy earned through volume and agreement with the human:** Hamel Husain and Shreya Shankar.
-- **The lethal trifecta** (private data + outside content + a way to send it out): Simon Willison.
-- **"How do we make this mistake impossible to happen again?"**: Lauren Tan.
-- **Agent-to-agent conversation:** the open A2A (Agent2Agent) protocol.
+O método junta o que aprendi operando com o que o mercado já provou:
+- **Os quatro tipos de memória** (procedural, semântica, episódica, de trabalho): CoALA, *Cognitive Architectures for Language Agents* (arXiv 2309.02427).
+- **Autonomia do juiz por volume e concordância com o humano:** Hamel Husain e Shreya Shankar.
+- **Trifecta letal** (dado privado + conteúdo de fora + canal de envio): Simon Willison.
+- **"Como fazer esse erro impossível de acontecer de novo?"**: Lauren Tan.
+- **Conversa entre agentes:** o protocolo aberto A2A (Agent2Agent).
 
-## The agents' skills
+## As skills dos agentes
 
-Each agent works from its own playbooks and improves them on its own with every correction. The list, with just the goal of each one: [skills.md](skills.md).
+Cada agente trabalha com os próprios manuais e os melhora sozinho a cada correção. A lista, só com o objetivo de cada um: [skills.md](skills.md).
